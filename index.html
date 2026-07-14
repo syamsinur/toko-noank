@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toko No'ank</title>
+    <link rel="icon" type="image/x-icon" href="./src/img/logo2.png" />
+
+    <!-- icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- css -->
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="bg-white font-inter">
+    <!-- nav section -->
+    <nav class="fixed top-0 right-0 left-0 py-5 px-[7%] flex justify-between items-center bg-primary/80 border-b border-secondary text-white z-9999">
+      <!-- title -->
+      <a href="#" class="text-xl italic font-semibold tracking-tighter md:text-2xl">Toko<span class="text-secondary">No'ank</span></a>
+
+      <!-- navigasi -->
+      <div id="item-nav" class="absolute bg-white w-60 h-screen right-0 top-full translate-x-full text-slate-900 md:static md:bg-transparent md:w-full md:h-0 md:translate-x-0 md:flex md:justify-center md:items-center">
+        <a href="#" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Beranda</a>
+        <a href="#about" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Tentang Kami</a>
+        <a href="#products" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Produk</a>
+        <a href="#limited" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Terbatas</a>
+        <a href="#contact" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Kontak</a>
+      </div>
+
+      <!-- extra nav -->
+      <div class="flex gap-1.5">
+        <a id="shopping-btn" href=""><i data-feather="shopping-cart"></i></a>
+        <a id="hamburger" href="" class="md:hidden"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <!-- section hero -->
+    <section id="home" class="mt-18 flex flex-wrap justify-center items-center md:pt-16">
+      <main class="w-full pt-6 pb-5 px-[7%] text-center md:w-1/2">
+        <h1 class="text-2xl font-bold text-shadow-slate-200 text-shadow-md md:text-5xl">Selamat Datang di Toko No'ank</h1>
+        <p class="mt-4 text-sm leading-4 text-shadow-slate-200 text-shadow-sm">
+          Menyediakan segala kebutuhan pokok rumah mulai dari beras, tepung,
+          minyak, dan lain-lain.
+        </p>
+      </main>
+      <aside>
+        <img src="./src/img/hero2.png" alt="hero">
+      </aside>
+    </section>
+
+    <!-- section about -->
+    <section id="about" class="pt-32 bg-primary mask-t-from-70% text-white px-5">
+      <h2 class="mb-4 text-2xl font-bold tracking-tight md:text-4xl">Tentang <span class="text-secondary">Kami</span></h2>
+      <div class="mt-10 flex flex-wrap">
+        <div class="w-full md:w-1/2">
+          <img src="./src/img/td2.png" alt="tampak depan">
+        </div>
+        <div class="w-full text-justify pt-5 md:w-1/2 md:pt-0 md:px-5">
+          <p class="text-base mb-5 tracking-wider md:text-lg">Toko kami sudah berdiri sejak tahun 2013 lalu yang saat ini terletak di jalan Bahagia no. 41, Kebunan, Bugih, Kabupaten Pamekasan.</p>
+          <p class="text-base tracking-wider md:text-lg">Pada awalnya kami hanya memakai sistem retail, setelah itu kami menerapkan sistem grosir karena adanya permintaan dari beberapa pelanggan sehingga sampai saat ini kami menyediakan layanan retail dan juga grosir.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- section -->
+
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="./src/script.js"></script>
+  </body>
+</html>
