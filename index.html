@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Toko No'ank</title>
-    <link rel="icon" type="image/x-icon" href="./src/img/logo2.png" />
+    <link rel="icon" type="image/x-icon" href="./src/img/logo.png" />
 
     <!-- icons -->
     <script src="https://unpkg.com/feather-icons"></script>
@@ -12,14 +12,14 @@
     <!-- css -->
     <link rel="stylesheet" href="./src/output.css" />
   </head>
-  <body class="bg-white font-inter">
+  <body class="bg-white font-inter pb-9999">
     <!-- nav section -->
     <nav class="fixed top-0 right-0 left-0 py-5 px-[7%] flex justify-between items-center bg-primary/80 border-b border-secondary text-white z-9999">
       <!-- title -->
-      <a href="#" class="text-xl italic font-semibold tracking-tighter md:text-2xl">Toko<span class="text-secondary">No'ank</span></a>
+      <a href="#" class="text-xl italic font-semibold tracking-tighter lg:text-2xl">Toko<span class="text-secondary">No'ank</span></a>
 
       <!-- navigasi -->
-      <div id="item-nav" class="absolute bg-white w-60 h-screen right-0 top-full translate-x-full text-slate-900 md:static md:bg-transparent md:w-full md:h-0 md:translate-x-0 md:flex md:justify-center md:items-center">
+      <div id="item-nav" class="absolute bg-slate-200 border-l border-secondary w-60 h-screen right-0 top-full translate-x-full text-slate-900 md:static md:bg-transparent md:w-full md:h-0 md:translate-x-0 md:flex md:justify-center md:items-center transition duration-300">
         <a href="#" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Beranda</a>
         <a href="#about" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Tentang Kami</a>
         <a href="#products" class="block relative m-4 pb-2 text-lg font-semibold hover:text-secondary after:content-[''] after:absolute after:w-full after:border-b-2 after:border-secondary after:origin-bottom-left after:left-0 after:bottom-0 after:scale-0 hover:after:scale-100 after:transition after:duration-300 md:text-base md:font-normal md:text-white md:hover:text-secondary md:after:origin-center">Produk</a>
@@ -28,7 +28,7 @@
       </div>
 
       <!-- extra nav -->
-      <div class="flex gap-1.5">
+      <div class="flex gap-2">
         <a id="shopping-btn" href=""><i data-feather="shopping-cart"></i></a>
         <a id="hamburger" href="" class="md:hidden"><i data-feather="menu"></i></a>
       </div>
@@ -43,26 +43,59 @@
           minyak, dan lain-lain.
         </p>
       </main>
-      <aside>
-        <img src="./src/img/hero2.png" alt="hero">
+      <aside class="mt-16">
+        <img src="./src/img/hero.png" alt="hero">
       </aside>
     </section>
 
     <!-- section about -->
-    <section id="about" class="pt-32 bg-primary mask-t-from-70% text-white px-5">
-      <h2 class="mb-4 text-2xl font-bold tracking-tight md:text-4xl">Tentang <span class="text-secondary">Kami</span></h2>
-      <div class="mt-10 flex flex-wrap">
+    <section id="about" class="pt-24 pb-24 bg-primary mask-t-from-85% text-white px-5">
+      <h2 class="mb-4 text-2xl font-bold tracking-tight md:hidden">Tentang <span class="text-secondary">Kami</span></h2>
+      <div class="mt-6 flex flex-wrap">
         <div class="w-full md:w-1/2">
-          <img src="./src/img/td2.png" alt="tampak depan">
+          <img src="./src/img/td.png" alt="tampak depan" class="rounded-xl">
         </div>
         <div class="w-full text-justify pt-5 md:w-1/2 md:pt-0 md:px-5">
+          <h2 class="hidden mb-4 text-4xl font-bold tracking-tight md:block">Tentang <span class="text-secondary">Kami</span></h2>
           <p class="text-base mb-5 tracking-wider md:text-lg">Toko kami sudah berdiri sejak tahun 2013 lalu yang saat ini terletak di jalan Bahagia no. 41, Kebunan, Bugih, Kabupaten Pamekasan.</p>
           <p class="text-base tracking-wider md:text-lg">Pada awalnya kami hanya memakai sistem retail, setelah itu kami menerapkan sistem grosir karena adanya permintaan dari beberapa pelanggan sehingga sampai saat ini kami menyediakan layanan retail dan juga grosir.</p>
         </div>
       </div>
     </section>
 
-    <!-- section -->
+    <!-- section products -->
+    <section id="products" class="pt-24 pb-24 px-5">
+      <h2 class="mb-10 text-2xl font-bold text-center tracking-tight md:mb-16 md:text-4xl">Produk <span class="text-primary">Kami</span></h2>
+      <!-- card -->
+       <div class="flex justify-center">
+        <div class="w-full flex flex-wrap justify-center items-center gap-2 md:w-[80%] md:gap-6">
+          <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
+            <img src="./src/img/products/grocery-basket.png" alt="sembako" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
+            <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Sembako</p>
+          </div>
+          <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
+            <img src="./src/img/products/beverages.png" alt="minuman" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
+            <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Minuman</p>
+          </div>
+          <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
+            <img src="./src/img/products/cigarettes.png" alt="rokok" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
+            <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Rokok</p>
+          </div>
+          <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
+            <img src="./src/img/products/snacks.png" alt="snack" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
+            <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Snack</p>
+          </div>
+          <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
+            <img src="./src/img/products/popsicle.png" alt="es krim" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
+            <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Es krim</p>
+          </div>
+          <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
+            <img src="./src/img/products/meds.png" alt="obat obatan" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
+            <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Obat-obatan</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <script>
       feather.replace();
