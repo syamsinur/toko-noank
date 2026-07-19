@@ -12,7 +12,7 @@
     <!-- css -->
     <link rel="stylesheet" href="./src/output.css" />
   </head>
-  <body class="bg-white font-inter pb-9999">
+  <body class="bg-white font-inter">
     <!-- nav section -->
     <nav class="fixed top-0 right-0 left-0 py-5 px-[7%] flex justify-between items-center bg-primary/80 border-b border-secondary text-white z-9999">
       <!-- title -->
@@ -37,7 +37,9 @@
     <!-- section hero -->
     <section id="home" class="mt-18 flex flex-wrap justify-center items-center md:pt-16">
       <main class="w-full pt-6 pb-5 px-[7%] text-center md:w-1/2">
+        <!-- heading hero -->
         <h1 class="text-2xl font-bold text-shadow-slate-200 text-shadow-md md:text-5xl">Selamat Datang di Toko No'ank</h1>
+        <!-- text hero -->
         <p class="mt-4 text-sm leading-4 text-shadow-slate-200 text-shadow-sm">
           Menyediakan segala kebutuhan pokok rumah mulai dari beras, tepung,
           minyak, dan lain-lain.
@@ -50,13 +52,17 @@
 
     <!-- section about -->
     <section id="about" class="pt-24 pb-24 bg-primary mask-t-from-85% text-white px-5">
-      <h2 class="mb-4 text-2xl font-bold tracking-tight md:hidden">Tentang <span class="text-secondary">Kami</span></h2>
+      <!-- heading about -->
+      <h2 class="relative mb-4 text-2xl font-bold tracking-tight md:hidden after:content-[''] after:absolute after:w-28 after:border-b-2 after:border-secondary after:origin-bottom-left after:left-5 after:-bottom-1">Tentang <span class="text-secondary">Kami</span></h2>
+      <!-- container about -->
       <div class="mt-6 flex flex-wrap">
+        <!-- img about -->
         <div class="w-full md:w-1/2">
           <img src="./src/img/td.png" alt="tampak depan" class="rounded-xl">
         </div>
+        <!-- text about -->
         <div class="w-full text-justify pt-5 md:w-1/2 md:pt-0 md:px-5">
-          <h2 class="hidden mb-4 text-4xl font-bold tracking-tight md:block">Tentang <span class="text-secondary">Kami</span></h2>
+          <h2 class="relative hidden mb-4 text-4xl font-bold tracking-tight md:block after:content-[''] after:absolute after:w-40 after:border-b-2 after:border-secondary after:origin-bottom-left after:left-8 after:-bottom-2">Tentang <span class="text-secondary">Kami</span></h2>
           <p class="text-base mb-5 tracking-wider md:text-lg">Toko kami sudah berdiri sejak tahun 2013 lalu yang saat ini terletak di jalan Bahagia no. 41, Kebunan, Bugih, Kabupaten Pamekasan.</p>
           <p class="text-base tracking-wider md:text-lg">Pada awalnya kami hanya memakai sistem retail, setelah itu kami menerapkan sistem grosir karena adanya permintaan dari beberapa pelanggan sehingga sampai saat ini kami menyediakan layanan retail dan juga grosir.</p>
         </div>
@@ -65,10 +71,13 @@
 
     <!-- section products -->
     <section id="products" class="pt-24 pb-24 px-5">
+      <!-- heading product -->
       <h2 class="mb-10 text-2xl font-bold text-center tracking-tight md:mb-16 md:text-4xl">Produk <span class="text-primary">Kami</span></h2>
-      <!-- card -->
+      <!-- card product-->
        <div class="flex justify-center">
+        <!-- card  product container-->
         <div class="w-full flex flex-wrap justify-center items-center gap-2 md:w-[80%] md:gap-6">
+          <!-- card product items -->
           <div class="group border rounded-lg border-slate-900 hover:bg-primary hover:text-white hover:border-white">
             <img src="./src/img/products/grocery-basket.png" alt="sembako" class="w-32 group-hover:scale-110 group-hover:opacity-50 md:w-56 transition duration-300">
             <p class="text-center text-sm mt-1.5 group-hover:scale-110 group-hover:-translate-y-16 group-hover:font-semibold md:text-lg md:group-hover:-translate-y-32 transition duration-300">Sembako</p>
@@ -98,18 +107,19 @@
     </section>
 
     <!-- section product limited -->
-    <section id="limited" class="pt-24 pb-24 px-5 bg-slate-100">
-      <h2 class="relative mb-10 text-2xl font-bold tracking-tight md:mb-16 md:text-4xl after:content-[''] after:absolute after:w-32 after:border-b-2 after:border-secondary after:origin-bottom-left after:left-6 after:-bottom-1 md:after:w-52 md:after:-bottom-2">Produk <span class="text-primary">Terbatas</span></h2>
+    <section id="limited" class="pt-24 pb-24 px-5 bg-primary">
+      <!-- heading product limited -->
+      <h2 class="relative mb-10 text-white text-2xl font-bold tracking-tight md:mb-16 md:text-4xl after:content-[''] after:absolute after:w-32 after:border-b-2 after:border-secondary after:origin-bottom-left after:left-6 after:-bottom-1 md:after:w-52 md:after:-bottom-2">Produk <span class="text-secondary">Terbatas</span></h2>
 
       <!-- card limited -->
-       <div class="flex justify-center">
-        <!-- card container -->
+       <div class="flex justify-center text-white">
+        <!-- card limited container -->
       <div class="w-full flex flex-wrap justify-center items-center gap-4 md:gap-8">
-        <!-- card item -->
-        <div class="p-8 flex flex-col justify-center items-center gap-6 border bg-white">
+        <!-- card limited item -->
+        <div class="p-8 flex flex-col justify-center items-center gap-6 border-2 border-slate-300">
           <div class="flex justify-center gap-4">
-            <a href="" class="flex justify-center items-center w-16 h-16 border rounded-full hover:bg-primary hover:text-white"><i data-feather="shopping-cart"></i></a>
-            <a href="" class="flex justify-center items-center w-16 h-16 border rounded-full hover:bg-primary hover:text-white"><i data-feather="eye"></i></a>
+            <a href="" class="flex justify-center items-center w-16 h-16 border rounded-full hover:bg-secondary hover:text-slate-900"><i data-feather="shopping-cart"></i></a>
+            <a href="" class="flex justify-center items-center w-16 h-16 border rounded-full hover:bg-secondary hover:text-slate-900"><i data-feather="eye"></i></a>
           </div>
           <img src="./src/img//limited/lorjuk.jpeg" alt="produk 1" class="w-52 h-64 object-cover md:w-64 md:h-72">
           <h3 class="text-base font-semibold md:text-lg">Lorjuk Crispy</h3>
@@ -118,6 +128,54 @@
       </div>
       </div>
     </section>
+
+    <!-- section contact -->
+    <section id="contact" class="pt-24 pb-24 px-5">
+      <!-- heading contact -->
+      <h2 class="relative mb-5 text-2xl text-center font-bold tracking-tight md:mb-16 md:text-4xl">Kontak <span class="text-primary">Kami</span></h2>
+      <p class="text-center text-sm mb-10 md:text-base">Anda bisa langsung datang ke lokasi toko kami atau dapat menghubungi kami melalui form di bawah ini</p>
+      <!-- container contact -->
+      <div class="flex flex-wrap justify-center items-center bg-slate-100">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3958.744657276622!2d113.46875747373488!3d-7.155493070198712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd77fd8bb3f4e1f%3A0xb86eae323084a4d1!2sToko%20No&#39;ank!5e0!3m2!1sid!2sid!4v1784448668512!5m2!1sid!2sid"  allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="w-full h-48 md:max-w-[55%] md:h-96"></iframe>
+        <form action="" class="w-full p-2 md:max-w-[45%] md:flex md:flex-col md:flex-1 md:px-4 md:gap-4">
+          <div class="flex items-center px-4 mt-2 bg-back border border-slate-300">
+              <i data-feather="user"></i>
+              <input class="w-full p-2 text-sm md:text-base outline-none" type="text" placeholder="masukkan Nama">
+          </div>
+          <div class="flex items-center px-4 mt-2 bg-back border border-slate-300">
+              <i data-feather="mail"></i>
+              <input class="w-full p-2 text-sm md:text-base outline-none" type="email" placeholder="masukkan Email">
+          </div>
+          <div class="flex items-center px-4 mt-2 bg-back border border-slate-300">
+              <i data-feather="phone"></i>
+              <input class="w-full p-2 text-sm md:text-base outline-none" type="number" placeholder="masukkan No. hp">
+          </div>
+          <button type="submit" class="block mt-4 mb-2 mx-auto px-4 py-2 text-white text-base bg-primary hover:opacity-80 cursor-pointer">Kirim Pesan!</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- footer -->
+     <footer class="bg-primary text-white text-center py-4 mt-12 text-xs md:text-sm">
+        <div class="flex justify-center pt-4 gap-4">
+            <a href=""><i data-feather="instagram" class="hover:text-back2"></i></a>
+            <a href=""><i data-feather="twitter" class="hover:text-back2"></i></a>
+            <a href=""><i data-feather="facebook" class="hover:text-back2"></i></a>
+        </div>
+
+        <div class="flex justify-center pt-4 gap-2 md:gap-3">
+            <a href="#home" class="hover:text-back2">Beranda</a> |
+            <a href="#about" class="hover:text-back2">Tentang Kami</a> |
+            <a href="#products" class="hover:text-back2">Produk</a> |
+            <a href="#limited" class="hover:text-back2">Produk Terbatas</a> |
+            <a href="#contact" class="hover:text-back2">Kontak</a>
+        </div>
+
+        <div class="flex justify-center pt-4 text-xs">
+            <p>Credit by <a href="" class="text-back font-semibold tracking-tight">Nur Syamsi</a>. | &copy; 2026.</p>
+        </div>
+     </footer>
+
 
     <script>
       feather.replace();
